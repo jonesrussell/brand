@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1456px;
+    height: 816px;
+    overflow: hidden;
+    background: #0a0f14;
+    font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+    color: #e8eef4;
+    position: relative;
+  }
+
+  /* Dot grid background */
+  .grid {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(0,180,160,0.18) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  /* Atmospheric glow */
+  .glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(0,180,160,0.07) 0%, transparent 70%);
+  }
+
+  /* Left accent bar */
+  .accent-bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+    background: #00b4a0;
+  }
+
+  /* Bottom teal line */
+  .bottom-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #00b4a0 0%, transparent 60%);
+  }
+
+  /* Main layout */
+  .content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    padding: 0 120px;
+  }
+
+  .greeting {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #00b4a0;
+    margin-bottom: 20px;
+  }
+
+  .publication-name {
+    font-size: 120px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: #e8eef4;
+    margin-bottom: 28px;
+  }
+
+  .divider {
+    width: 80px;
+    height: 2px;
+    background: #00b4a0;
+    margin-bottom: 28px;
+  }
+
+  .tagline {
+    font-size: 28px;
+    color: #7a9ab5;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .projects {
+    display: flex;
+    gap: 64px;
+  }
+
+  .project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .project-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #e8eef4;
+    letter-spacing: 0.04em;
+  }
+
+  .project-desc {
+    font-size: 14px;
+    color: #7a9ab5;
+    font-weight: 400;
+    text-align: center;
+  }
+
+  .author {
+    position: absolute;
+    bottom: 32px;
+    right: 48px;
+    font-size: 16px;
+    color: rgba(122,154,181,0.6);
+    letter-spacing: 0.05em;
+  }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="glow"></div>
+  <div class="accent-bar"></div>
+  <div class="bottom-line"></div>
+
+  <div class="content">
+    <div class="greeting">Newsletter</div>
+    <div class="publication-name">Ahnii!</div>
+    <div class="divider"></div>
+    <div class="tagline">Building Indigenous digital sovereignty infrastructure</div>
+    <div class="projects">
+      <div class="project">
+        <div class="project-name">Waaseyaa</div>
+        <div class="project-desc">PHP framework for<br>Indigenous governance</div>
+      </div>
+      <div class="project">
+        <div class="project-name">Minoo</div>
+        <div class="project-desc">Language and cultural<br>preservation</div>
+      </div>
+      <div class="project">
+        <div class="project-name">OIATC</div>
+        <div class="project-desc">Ontario Indigenous<br>Technology Council</div>
+      </div>
+      <div class="project">
+        <div class="project-name">NorthOps</div>
+        <div class="project-desc">Consulting for<br>communities</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="author">Russell Jones · Sagamok Anishnawbek</div>
+</body>
+</html>

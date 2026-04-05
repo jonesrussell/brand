@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 2560px;
+    height: 1440px;
+    overflow: hidden;
+    background: #0a0f14;
+    font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+    color: #e8eef4;
+    position: relative;
+  }
+
+  /* Dot grid — fills full canvas */
+  .grid {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(0,180,160,0.14) 2px, transparent 2px);
+    background-size: 64px 64px;
+  }
+
+  /* Atmospheric glow — centered left */
+  .glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 50% 80% at 30% 50%, rgba(0,180,160,0.07) 0%, transparent 70%);
+  }
+
+  /* Left accent bar */
+  .accent-bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 10px;
+    background: #00b4a0;
+  }
+
+  /* Bottom line */
+  .bottom-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #00b4a0 0%, transparent 50%);
+  }
+
+  /*
+    Safe zone: 1546x423px centered in 2560x1440
+    Top offset: (1440 - 423) / 2 = 508.5px
+    Left offset: (2560 - 1546) / 2 = 507px
+  */
+  .safe-zone {
+    position: absolute;
+    top: 508px;
+    left: 507px;
+    width: 1546px;
+    height: 423px;
+    display: flex;
+    align-items: center;
+    gap: 0;
+  }
+
+  /* Left: identity */
+  .left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .greeting {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.20em;
+    text-transform: uppercase;
+    color: #00b4a0;
+  }
+
+  .name {
+    font-size: 110px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: #e8eef4;
+  }
+
+  .tagline {
+    font-size: 30px;
+    color: #7a9ab5;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+
+  /* Divider */
+  .divider {
+    width: 1px;
+    height: 260px;
+    background: rgba(255,255,255,0.08);
+    margin: 0 80px;
+    flex-shrink: 0;
+  }
+
+  /* Right: projects */
+  .right {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 380px;
+  }
+
+  .project {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .project-name {
+    font-size: 26px;
+    font-weight: 600;
+    color: #e8eef4;
+    letter-spacing: 0.02em;
+  }
+
+  .project-desc {
+    font-size: 17px;
+    color: #7a9ab5;
+    font-weight: 400;
+  }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="glow"></div>
+  <div class="accent-bar"></div>
+  <div class="bottom-line"></div>
+
+  <div class="safe-zone">
+    <div class="left">
+      <div class="greeting">Ahnii!</div>
+      <div class="name">Russell Jones</div>
+      <div class="tagline">Ojibwe developer from Sagamok</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="right">
+      <div class="project">
+        <div class="project-name">Waaseyaa</div>
+        <div class="project-desc">PHP framework for Indigenous governance</div>
+      </div>
+      <div class="project">
+        <div class="project-name">Minoo</div>
+        <div class="project-desc">Language and cultural preservation</div>
+      </div>
+      <div class="project">
+        <div class="project-name">OIATC</div>
+        <div class="project-desc">Ontario Indigenous Technology Council</div>
+      </div>
+      <div class="project">
+        <div class="project-name">NorthOps</div>
+        <div class="project-desc">Consulting for communities</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
